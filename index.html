@@ -8,7 +8,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Heures Pro">
-<title>Heures Pro V70</title>
+<title>Heures Pro V71</title>
 <style>
 :root{--bg:#08090d;--surface:#11131a;--surface2:#171a23;--surface3:#202431;--line:#292e3a;--text:#f7f8fb;--muted:#9299a8;--purple:#8b5cf6;--purple2:#b794ff;--green:#22c985;--orange:#f5a524;--red:#ef5262;--blue:#4f8cff;--shadow:0 20px 55px #0009;--r:22px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{background:var(--bg);-webkit-text-size-adjust:100%}body{margin:0;min-width:320px;background:radial-gradient(850px 380px at 50% -140px,#334a7822,transparent 70%),radial-gradient(600px 320px at 100% 20%,#7b4ce515,transparent 70%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,Arial,sans-serif;overscroll-behavior-y:none}button,input{font:inherit}button{touch-action:manipulation}.app{width:min(100%,760px);margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(126px + env(safe-area-inset-bottom));min-height:100dvh}
@@ -564,12 +564,141 @@ body[data-theme="light"] .themeChoice{background:#f7f9fc;color:#24374a;border-co
 body[data-theme="light"] .themeChoice.selected{background:#e7f6fa;border-color:#169fc0}
 body[data-theme="light"] .themeChoice small{color:#687c90}
 </style>
+<style id="v71-light-theme-complete">
+/* V71 — harmonisation complète du thème clair */
+body[data-theme="light"], body[data-theme="light"] html{
+  background:#f3f5f8!important;color:#202b39!important;
+}
+body[data-theme="light"] .app{background:transparent!important;color:#202b39!important}
+body[data-theme="light"] .card,
+body[data-theme="light"] .subCard,
+body[data-theme="light"] .nightCard,
+body[data-theme="light"] .stat,
+body[data-theme="light"] .moneybox,
+body[data-theme="light"] .compactGrid>div,
+body[data-theme="light"] .annualTotals>div,
+body[data-theme="light"] .historyWeek,
+body[data-theme="light"] .historyDay,
+body[data-theme="light"] .primeItem,
+body[data-theme="light"] .annualMonthCard,
+body[data-theme="light"] .annualMonthMetric,
+body[data-theme="light"] .historyMonthSummary,
+body[data-theme="light"] .historySelector,
+body[data-theme="light"] .monthSelector,
+body[data-theme="light"] .compactList,
+body[data-theme="light"] .editGrid,
+body[data-theme="light"] .copySource,
+body[data-theme="light"] .copyTarget{
+  background:#fff!important;color:#243447!important;border-color:#dce3eb!important;
+  box-shadow:0 6px 20px #24364a0c!important;
+}
+body[data-theme="light"] .historyItem,
+body[data-theme="light"] .timeRow,
+body[data-theme="light"] .dayPreview,
+body[data-theme="light"] .wheelbox,
+body[data-theme="light"] .wheel,
+body[data-theme="light"] .annualChartWrap,
+body[data-theme="light"] .annualChartBody,
+body[data-theme="light"] .annualBarTrack,
+body[data-theme="light"] .historyStair,
+body[data-theme="light"] .historyDayBody{
+  background:#f7f9fc!important;color:#26384b!important;border-color:#dce3eb!important;
+}
+body[data-theme="light"] .title,
+body[data-theme="light"] .head h2,
+body[data-theme="light"] .head h3,
+body[data-theme="light"] .sectionTitle,
+body[data-theme="light"] .historyDate,
+body[data-theme="light"] .historyHours,
+body[data-theme="light"] .historyDayTitle,
+body[data-theme="light"] .historyWeekTitle,
+body[data-theme="light"] .annualMonthCardName,
+body[data-theme="light"] .annualMonthMetric,
+body[data-theme="light"] .primeName,
+body[data-theme="light"] .row b,
+body[data-theme="light"] .salaryRow b{
+  color:#202f40!important;
+}
+body[data-theme="light"] .muted,
+body[data-theme="light"] .sectionNote,
+body[data-theme="light"] .primeMeta,
+body[data-theme="light"] .historyMeta,
+body[data-theme="light"] .chartSub,
+body[data-theme="light"] .eyebrow,
+body[data-theme="light"] .field label,
+body[data-theme="light"] .simpleField label,
+body[data-theme="light"] .historyDayMeta,
+body[data-theme="light"] .annualChartScale,
+body[data-theme="light"] .annualBarLabel,
+body[data-theme="light"] .annualBarValue,
+body[data-theme="light"] .dow{
+  color:#687b90!important;
+}
+body[data-theme="light"] input:not([type="checkbox"]):not([type="radio"]),
+body[data-theme="light"] select,
+body[data-theme="light"] textarea{
+  background:#f7f9fc!important;color:#202f40!important;border:1px solid #ccd7e3!important;
+}
+body[data-theme="light"] input::placeholder,
+body[data-theme="light"] textarea::placeholder{color:#8797a8!important}
+body[data-theme="light"] .btn.dark,
+body[data-theme="light"] .textAction,
+body[data-theme="light"] .historyChevron,
+body[data-theme="light"] .calnav button,
+body[data-theme="light"] .close{
+  background:#eaf0f6!important;color:#30465c!important;border-color:#d3dee8!important;
+}
+body[data-theme="light"] .badge{background:#e8f3f7!important;color:#24647a!important;border-color:#cfe5ed!important}
+body[data-theme="light"] .row,
+body[data-theme="light"] .salaryRow,
+body[data-theme="light"] .infoLine,
+body[data-theme="light"] .switchRow,
+body[data-theme="light"] .detailPunch,
+body[data-theme="light"] .primeItem{border-color:#e1e7ee!important}
+body[data-theme="light"] .historyDayMeta span{background:#edf2f7!important;color:#65788c!important;border-color:#dce4ec!important}
+body[data-theme="light"] .annualBarTrack{background:#e5ebf1!important}
+body[data-theme="light"] .annualBar{background:linear-gradient(180deg,#34c6bf,#168fc4)!important}
+body[data-theme="light"] .calday{color:#30465c!important}
+body[data-theme="light"] .calday.has{background:#e4f0f8!important}
+body[data-theme="light"] .calday.today{outline-color:#8296aa!important}
+body[data-theme="light"] .calday.sel{background:#258bbd!important;color:#fff!important}
+body[data-theme="light"] .item{color:#8292a4!important}
+body[data-theme="light"] .item.sel{color:#203449!important}
+body[data-theme="light"] .select-band{border-color:#1c9fc1!important;background:#1c9fc111!important}
+body[data-theme="light"] .wheelbox{background:#f7f9fc!important}
+body[data-theme="light"] .taxChoice span{background:#f7f9fc!important;color:#687b90!important;border-color:#d4dee8!important}
+body[data-theme="light"] .taxChoice input:checked+span{background:#e5f5fa!important;color:#14516a!important;border-color:#169fc0!important}
+body[data-theme="light"] .primeDot{background:#159fbd!important;box-shadow:0 0 0 5px #159fbd18!important}
+body[data-theme="light"] .switch span{background:#c9d3dd!important}
+body[data-theme="light"] .switch input:checked+span{background:#159fbd!important}
+body[data-theme="light"] .bottomNav{background:#ffffffed!important;border-color:#d6e0e9!important}
+body[data-theme="light"] .bottomNav button{color:#66788c!important}
+body[data-theme="light"] .bottomNav button.active{background:linear-gradient(145deg,#168fc4,#2855a1)!important;color:#fff!important}
+body[data-theme="light"] .sheet{background:#fff!important;color:#202b39!important;border-color:#dce3eb!important}
+body[data-theme="light"] .modal{background:#24364a66!important}
+body[data-theme="light"] .toast{background:#173b58!important;color:#fff!important}
+body[data-theme="light"] .dashboardHero,
+body[data-theme="light"] .hero,
+body[data-theme="light"] .salaryHero{background:linear-gradient(145deg,#173b58,#205e89)!important;color:#fff!important}
+body[data-theme="light"] .heroTime,
+body[data-theme="light"] .salaryMain,
+body[data-theme="light"] .dashboardHero *,
+body[data-theme="light"] .hero *,
+body[data-theme="light"] .salaryHero *{color:#fff}
+body[data-theme="light"] .metricCard{background:#fff!important;color:#202b39!important;border-color:#dce3eb!important}
+body[data-theme="light"] .metricCard b,
+body[data-theme="light"] .metricCard strong{color:#202b39!important}
+body[data-theme="light"] .monthPeek{background:#fff!important;color:#202b39!important;border-color:#dce3eb!important}
+body[data-theme="light"] .highlightRow{background:#e6f7f5!important;color:#185e59!important;border-color:#bce9e3!important}
+body[data-theme="light"] .themeChoice{background:#f7f9fc!important;color:#24374a!important;border-color:#d4dee8!important}
+body[data-theme="light"] .themeChoice.selected{background:#e7f6fa!important;border-color:#169fc0!important}
+</style>
 </head>
 <body>
 <div id="app" class="app"></div>
 <nav class="bottomNav"><button class="active" data-page="home"><i>⌂</i><span>Accueil</span></button><button data-page="history"><i>▤</i><span>Historique</span></button><button data-page="salary"><i>€</i><span>Salaire</span></button><button data-page="settings"><i>⚙</i><span>Réglages</span></button></nav>
 <div id="modal" class="modal"></div><div id="toast" class="toast"></div>
-<script src="app.js?v=70"></script>
+<script src="app.js?v=71"></script>
 </body>
 </html>
 
